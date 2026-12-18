@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://junhao-319.github.io/mistral-5-nano-cost-calculator/sitemap.xml
